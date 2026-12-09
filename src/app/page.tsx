@@ -44,8 +44,8 @@ export default async function Home() {
                                 letterSpacing: "-0.03em",
                             }}
                         >
-                            Starts as a graduate.<br className="hidden md:block" />
-                            Ends as a <span className="italic-accent">consultant.</span>
+                            Start as a graduate.<br className="hidden md:block" />
+                            End as a<span className="italic-accent">consultant.</span>
                         </h1>
 
                         <p className="text-[13.5px] md:text-[14px] text-body max-w-md mx-auto lg:mx-0 leading-relaxed font-medium">
